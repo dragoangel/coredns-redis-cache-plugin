@@ -350,6 +350,9 @@ pip install --user pre-commit
 make hooks                  # runs `pre-commit install`
 ```
 
+After upgrading Go, rerun `make tools` so the installed tools support and are
+built with the active Go version.
+
 **Windows** (winget is built into Windows 10/11):
 
 ```cmd
